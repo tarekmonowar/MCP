@@ -1,0 +1,12 @@
+in std io tarnsport mcp comunicate standerd input/output and console.log() writes in standerd output.it accedentely interfre mcp protocol because its reserved for MCP protocol messages (tools, responses). so use console.error() instead of console.log(). its gone STDERR(standerd error) (safe for logs) 
+
+
+SSE / HTTP case (safe)
+HTTP response → data
+console.log → server logs (terminal)
+👉 এখানে console.log safe ✔
+👉 কারণ HTTP response আলাদা channel
+
+
+
+and SSE ketre return content-Types :text/event-stream dite hoy application/json bodole

@@ -38,6 +38,7 @@ async function main() {
   const transport = new StdioServerTransport(); //for cli-based server
   // const transport = new SSEServerTransport(...) //for web-based server and stream SSE
   await server.connect(transport);
+  console.error("🌤️  Weather MCP Server Started!");
 }
 main().catch(console.error);
 

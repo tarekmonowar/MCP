@@ -34,18 +34,18 @@ const mcpTools = tools.tools.map((tool) => ({
 }));
 
 // 3. LLM call
-const response = await llm.chat({
-  messages: [{ role: "user", content: userMessage }],
-  tools: mcpTools,
-});
+// const response = await llm.chat({
+//   messages: [{ role: "user", content: userMessage }],
+//   tools: mcpTools,
+// });
 
 // 4. LLM says tool call needed
-if (response.toolCall) {
-  const result = await client.callTool({
-    name: response.toolCall.name,
-    arguments: response.toolCall.args,
-  });
-}
+// if (response.toolCall) {
+//   const result = await client.callTool({
+//     name: response.toolCall.name,
+//     arguments: response.toolCall.args,
+//   });
+// }
 
 // Option A (recommended)
 // /backend
