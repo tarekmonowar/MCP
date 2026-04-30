@@ -14,7 +14,7 @@ server.registerTool(
     title: "Track Package",
     description: "Track package delivery status",
     inputSchema: {
-      trackingNumber: z.string().length(10).describe("Package tracking number"),
+      trackingNumber: z.string().describe("Package tracking number"),
     },
   },
 
